@@ -9,7 +9,6 @@
     <li><strong>Popular Power</strong> - Data Scientist &amp; Product Manager (2025 - present)</li>
     <li><strong>VEMO</strong> - Product Manager, app for electric-vehicle lease-to-own drivers (2024 - 2025)</li>
     <li><strong>Creze</strong> - Credit Risk Analyst (2022 - 2023)</li>
-    <li><strong>Grupo Mundomas</strong> - Sales Manager (2021)</li>
 </ul>
 
 <h2>🎓 Education</h2>
